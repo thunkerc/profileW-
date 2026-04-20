@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="John Doe - Professional Web Developer and Photographer. Specializing in modern web development (HTML, CSS, JavaScript, React) and stunning photography. View my portfolio and hire me for your next project."
+    />
+    <title>John Doe | Software Engineer & Developer</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👨‍💻</text></svg>"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="navbar-wrapper">
+      <nav aria-label="Primary navigation" class="navbar">
+        <h1 class="logo">
+          <a href="#home" aria-label="John Doe Portfolio Home">John Doe</a>
+        </h1>
+        <ul role="list" class="nav-links">
+          <li>
+            <a href="#home" data-section="home" class="nav-link active">Home</a>
+          </li>
+          <li>
+            <a href="#about" data-section="about" class="nav-link">About</a>
+          </li>
+          <li>
+            <a href="#projects" data-section="projects" class="nav-link"
+              >Projects</a
+            >
+          </li>
+          <li>
+            <a href="#contacts" data-section="contacts" class="nav-link"
+              >Contacts</a
+            >
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <!-- hero section -->
+      <section id="hero" class="hero" data-section="home" tabindex="-1">
+        <div class="hero-content">
+          <h1>Building Digital Solutions with Precision</h1>
+          <p>
+            <strong>I'm John Doe</strong>
+            A Software Engineer specializing in scalable web and mobile
+            application
+          </p>
+
+          <a href="#projects" class="btn btn-primary btn-call">See my work</a>
+        </div>
+      </section>
+
+      <!-- about section -->
+      <section id="about" class="about" data-section="about" tabindex="-1">
+        <div class="container">
+          <div class="about-content">
+            <h2>About me</h2>
+            <p>
+              I am a software engineer with a passion for solving complex
+              problems through clean, efficient code. With expertise in
+              <strong>SQL, Python, and Java</strong>, I bridge the gap between
+              technical requirements and user-centric design.
+            </p>
+
+            <p>
+              I enjoy building scalable applications, improving system
+              performance, and turning ideas into practical digital experiences.
+              I value clean architecture, thoughtful problem-solving, and
+              writing code that is easy to maintain and extend.
+            </p>
+
+            <p>
+              Outside of development, I keep learning new technologies and
+              exploring ways to create better products for real users.
+            </p>
+          </div>
+          <div class="skill-progress-preview" id="skills">
+            <div class="skill-progress-item">
+              <span class="skill-label">SQL</span>
+              <div class="skill-progress">
+                <div class="skill-progress-bar" data-width="80"></div>
+                <span class="skill-percentage">80%</span>
+              </div>
+            </div>
+
+            <div class="skill-progress-item">
+              <span class="skill-label">Python</span>
+              <div class="skill-progress">
+                <div class="skill-progress-bar" data-width="89"></div>
+                <span class="skill-percentage">89%</span>
+              </div>
+            </div>
+
+            <div class="skill-progress-item">
+              <span class="skill-label">Java</span>
+              <div class="skill-progress">
+                <div class="skill-progress-bar" data-width="95"></div>
+                <span class="skill-percentage">95%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- project section -->
+      <section
+        id="projects"
+        class="projects"
+        data-section="projects"
+        tabindex="-1"
+      >
+        <h2>Featured Projects</h2>
+
+        <div class="project-content-grid">
+          <!-- ✅ Project 1: Car Refueling -->
+          <figure>
+            <img
+              src="mkg-tracker.png"
+              alt="Screenshot of MPG tracker mobile app showing fuel tracking"
+              loading="lazy"
+            />
+            <figcaption>
+              <h3>MPG Tracker</h3>
+              <p>
+                🚗 Mobile app for fuel tracking, cost analysis,expense and
+                vehicle maintenance. Real-time MPG calculations.
+              </p>
+              <div class="tech-stack">
+                <span class="tech-tag">React Native</span>
+                <span class="tech-tag">Node.js</span>
+                <span class="tech-tag">MongoDB</span>
+              </div>
+            </figcaption>
+          </figure>
+
+          <!-- ✅ Project 2: Music Tracker -->
+          <figure>
+            <img
+              src="fitness-tracker.jpg"
+              alt="Music Tracker App"
+              loading="lazy"
+            />
+            <figcaption>
+              <h3>Fitness Tracker</h3>
+              <p>
+                💪 Web app that monitors user health metrics including heart
+                rate, calories burned, steps, and workout progress. Track your
+                fitness journey
+              </p>
+              <div class="tech-stack">
+                <span class="tech-tag">React</span>
+                <span class="tech-tag">Chart.js</span>
+                <span class="tech-tag">Tailwind</span>
+              </div>
+            </figcaption>
+          </figure>
+
+          <!-- ✅ Project 3: Crono Social Share -->
+          <figure>
+            <img
+              src="crono-meter.png"
+              alt="Crono Social Share"
+              loading="lazy"
+            />
+            <figcaption>
+              <h3>Crono Social Share</h3>
+              <p>
+                📱 Web app that calculates comprehensive nutrition facts for
+                meals and recipes.
+              </p>
+              <div class="tech-stack">
+                <span class="tech-tag">Next.js</span>
+                <span class="tech-tag">Prisma</span>
+                <span class="tech-tag">Vercel</span>
+              </div>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- contacts section -->
+      <section
+        id="contacts"
+        class="contacts"
+        data-section="contacts"
+        tabindex="-1"
+      >
+        <div class="container">
+          <div class="section-header">
+            <h2>Get in Touch</h2>
+          </div>
+          <div class="contacts-grid">
+            <nav class="social-media" aria-label="Social media">
+              <ul role="list" class="social-links">
+                <li>
+                  <a
+                    href="#"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Discord"
+                  >
+                    <i class="fab fa-discord"></i>
+                    <span>Discord</span>
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="#"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="WeChat"
+                  >
+                    <i class="fab fa-weixin"></i>
+                    <span>WeChat</span>
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="#"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="LinkedIn"
+                  >
+                    <i class="fab fa-linkedin"></i>
+                    <span>LinkedIn</span>
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="#"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="YouTube"
+                  >
+                    <i class="fab fa-youtube"></i>
+                    <span>YouTube</span>
+                  </a>
+                </li>
+              </ul>
+            </nav>
+            <form action="#" method="get" class="contacts-form">
+              <div class="form-field">
+                <label for="fullName"
+                  >Full Name <span aria-hidden="true">*</span></label
+                >
+                <input
+                  type="text"
+                  id="fullName"
+                  name="fullName"
+                  required
+                  maxlength="50"
+                  aria-describedby="fullName-error"
+                />
+                <span
+                  class="error-message"
+                  id="fullName-error"
+                  role="alert"
+                ></span>
+              </div>
+
+              <div class="form-field">
+                <label for="email"
+                  >Email <span aria-hidden="true">*</span></label
+                >
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  required
+                  maxlength="100"
+                  aria-describedby="email-error"
+                />
+                <span
+                  class="error-message"
+                  id="email-error"
+                  role="alert"
+                ></span>
+              </div>
+              <div class="form-field">
+                <label for="subject"
+                  >Subject <span aria-hidden="true">*</span></label
+                >
+                <input
+                  type="text"
+                  id="subject"
+                  name="subject"
+                  required
+                  maxlength="100"
+                  aria-describedby="subject-error"
+                />
+                <span
+                  class="error-message"
+                  id="subject-error"
+                  role="alert"
+                ></span>
+              </div>
+
+              <div class="form-field">
+                <label for="message"
+                  >Message <span aria-hidden="true">*</span></label
+                >
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="6"
+                  required
+                  maxlength="500"
+                  aria-describedby="message-error"
+                ></textarea>
+                <span
+                  class="error-message"
+                  id="message-error"
+                  role="alert"
+                ></span>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" id="btn-submit" class="btn btn-primary">
+                  Send Message
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <div class="container">
+          <div class="footer-content">
+            <div class="footer-brand">
+              <h3>John Doe</h3>
+              <p>Software Engineer & Developer</p>
+            </div>
+
+            <nav class="footer-nav" aria-label="Secondary navigation">
+              <ul role="list">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contacts">Contact</a></li>
+              </ul>
+            </nav>
+
+            <div class="footer-social">
+              <ul role="list" class="social-links">
+                <li>
+                  <a
+                    href="#"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="LinkedIn"
+                    ><i class="fab fa-linkedin"></i
+                  ></a>
+                </li>
+                <li>
+                  <a
+                    href="#"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="GitHub"
+                    ><i class="fab fa-github"></i
+                  ></a>
+                </li>
+                <li>
+                  <a
+                    href="#"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Discord"
+                    ><i class="fab fa-discord"></i
+                  ></a>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="footer-bottom">
+            <p>
+              &copy; 2026 John Doe. All rights reserved. |
+              <a href="#">Privacy Policy</a>
+            </p>
+          </div>
+        </div>
+      </footer>
+    </main>
+    <script src="interactive.js"></script>
+  </body>
+</html>
